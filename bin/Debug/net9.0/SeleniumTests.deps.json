@@ -1,0 +1,86 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SeleniumTests/1.0.0": {
+        "dependencies": {
+          "Selenium.Support": "4.37.0",
+          "Selenium.WebDriver": "4.37.0",
+          "Selenium.WebDriver.ChromeDriver": "141.0.7390.7800"
+        },
+        "runtime": {
+          "SeleniumTests.dll": {}
+        }
+      },
+      "Selenium.Support/4.37.0": {
+        "dependencies": {
+          "Selenium.WebDriver": "4.37.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/WebDriver.Support.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "Selenium.WebDriver/4.37.0": {
+        "runtime": {
+          "lib/net8.0/WebDriver.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/native/selenium-manager": {
+            "rid": "linux",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx/native/selenium-manager": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win/native/selenium-manager.exe": {
+            "rid": "win",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Selenium.WebDriver.ChromeDriver/141.0.7390.7800": {}
+    }
+  },
+  "libraries": {
+    "SeleniumTests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Selenium.Support/4.37.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-92122sne3RrSyTXtzKNfm7gcg717ptGzm8fIUcr3WX1hF2Hk+m/TS9wcw1gsDlW0XLbetY4NkNL5HT4K4VTDMg==",
+      "path": "selenium.support/4.37.0",
+      "hashPath": "selenium.support.4.37.0.nupkg.sha512"
+    },
+    "Selenium.WebDriver/4.37.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0YDBx1Ck+m5ZKw1eoE70Dj1e2zZ/g4piaBhztwz2mcilJDU4h1Q2PLfQP5LwMYMqG4QhW/TatxkZZtIY/q2baA==",
+      "path": "selenium.webdriver/4.37.0",
+      "hashPath": "selenium.webdriver.4.37.0.nupkg.sha512"
+    },
+    "Selenium.WebDriver.ChromeDriver/141.0.7390.7800": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dXt+q88WQijxXzig8DFjUE8nmtEIJnvgUK7hd9oHtUQdlvSc84BZ2IOTvd3ashMoY6lK9dEna/GifrUvMI+/0Q==",
+      "path": "selenium.webdriver.chromedriver/141.0.7390.7800",
+      "hashPath": "selenium.webdriver.chromedriver.141.0.7390.7800.nupkg.sha512"
+    }
+  }
+}

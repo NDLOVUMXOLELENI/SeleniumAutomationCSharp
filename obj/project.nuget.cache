@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "k1BJih8Bqns=",
+  "success": true,
+  "projectFilePath": "/Users/mxolelenindlovu/Desktop/AUTOMATION-PROJECTS/C#-SELENIUM/CSharpSeleniumAssessment/SeleniumTests/SeleniumTests.csproj",
+  "expectedPackageFiles": [
+    "/Users/mxolelenindlovu/.nuget/packages/selenium.support/4.37.0/selenium.support.4.37.0.nupkg.sha512",
+    "/Users/mxolelenindlovu/.nuget/packages/selenium.webdriver/4.37.0/selenium.webdriver.4.37.0.nupkg.sha512",
+    "/Users/mxolelenindlovu/.nuget/packages/selenium.webdriver.chromedriver/141.0.7390.7800/selenium.webdriver.chromedriver.141.0.7390.7800.nupkg.sha512"
+  ],
+  "logs": []
+}
