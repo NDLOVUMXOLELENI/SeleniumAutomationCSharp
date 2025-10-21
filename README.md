@@ -62,7 +62,7 @@ git clone https://github.com/NDLOVUMXOLELENI/SeleniumAutomationCSharp.git
 cd SeleniumAutomationCSharp/SeleniumTests
 dotnet run
 
-👤 Author  
+###👤 Author  
 Mxoleleni Ndlovu  
 Quality Assurance Engineer | Manual & Automation Testing  
 (Cypress, Playwright, Selenium, C#, JavaScript, Python)  
